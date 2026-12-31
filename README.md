@@ -40,6 +40,17 @@ No manual coding required.
 
 **Design Tip:** Inspired by [Journey CV — CV Letter](https://journey-cv.framer.website/cvletter). I loved the quill handwriting concept and decided to share it as a free, standalone Framer component.
 
+V1.1 — Performance & Accessibility Update
+
+Optimized handwriting animation with intelligent caching.
+
+Faster replay and smoother initial loading.
+
+Adaptive text reveal for longer content without truncation.
+
+Improved screen reader support and keyboard accessibility.
+
+Fixed visual flickering during page refresh.
 ---
 
 ## Türkçe
@@ -72,6 +83,14 @@ Kod yazmanıza gerek yok.
 
 **Tasarım İpucu:** [Journey CV — CV Letter](https://journey-cv.framer.website/cvletter) tasarımından ilham aldım. Tüy kalemle yazım konseptini çok beğendiğim için bağımsız ve ücretsiz bir Framer bileşeni olarak paylaşmaya karar verdim.
 
+**V1.1 — Performans ve Erişilebilirlik Güncellemesi**
+
+- Akıllı önbellekle optimize edilmiş el yazısı animasyonu.
+- Daha hızlı tekrar oynatma ve pürüzsüz açılış.
+- Uzun metinlerde içerik kaybı olmadan uyarlanabilir geçiş.
+- Geliştirilmiş ekran okuyucu ve klavye erişilebilirliği.
+- Sayfa yenilemelerindeki görsel titreşim sorunu düzeltildi.
+  
 ---
 
 ### Built With
