@@ -6,6 +6,8 @@
 
 Free Framer Component · V1.0 · Built by [DeafBuild](https://deaf.build/)
 
+**[Get Quill Writer on Framer Marketplace](https://www.framer.com/marketplace/components/quill-writer/)**
+
 [English](#english) · [Türkçe](#türkçe)
 
 ## English
@@ -34,7 +36,7 @@ Quill Writer brings text to life through animated quill handwriting and ink dipp
 
 No manual coding required.
 
-**Framer Component:** Sharing link coming soon.
+**Framer Component:** [Get Quill Writer for free on Framer Marketplace](https://www.framer.com/marketplace/components/quill-writer/).
 
 **Design Tip:** Inspired by [Journey CV — CV Letter](https://journey-cv.framer.website/cvletter). I loved the quill handwriting concept and decided to share it as a free, standalone Framer component.
 
@@ -66,7 +68,7 @@ Quill Writer, tüy kalemle el yazısı ve mürekkebe batırma animasyonuyla meti
 
 Kod yazmanıza gerek yok.
 
-**Framer Bileşeni:** Paylaşım bağlantısı yakında eklenecek.
+**Framer Bileşeni:** [Quill Writer'ı Framer Marketplace üzerinden ücretsiz edinin](https://www.framer.com/marketplace/components/quill-writer/).
 
 **Tasarım İpucu:** [Journey CV — CV Letter](https://journey-cv.framer.website/cvletter) tasarımından ilham aldım. Tüy kalemle yazım konseptini çok beğendiğim için bağımsız ve ücretsiz bir Framer bileşeni olarak paylaşmaya karar verdim.
 
