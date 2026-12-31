@@ -4,7 +4,7 @@
 
 **Natural handwriting with a quill.**
 
-Free Framer Component · V1.0 · Built by [DeafBuild](https://deaf.build/)
+Free Framer Component · V1.1 · Built by [DeafBuild](https://deaf.build/)
 
 **[Get Quill Writer on Framer Marketplace](https://www.framer.com/marketplace/components/quill-writer/)**
 
