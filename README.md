@@ -1,5 +1,7 @@
 # Quill Writer
 
+![Quill Writer — Velvet Burgundy cover](QuillWriter-Cover.png)
+
 **Natural handwriting with a quill.**
 
 Free Framer Component · V1.0 · Built by [DeafBuild](https://deaf.build/)
@@ -34,6 +36,8 @@ No manual coding required.
 
 **Framer Component:** Sharing link coming soon.
 
+**Design Tip:** Inspired by [Journey CV — CV Letter](https://journey-cv.framer.website/cvletter). I loved the quill handwriting concept and decided to share it as a free, standalone Framer component.
+
 ---
 
 ## Türkçe
@@ -63,6 +67,8 @@ Quill Writer, tüy kalemle el yazısı ve mürekkebe batırma animasyonuyla meti
 Kod yazmanıza gerek yok.
 
 **Framer Bileşeni:** Paylaşım bağlantısı yakında eklenecek.
+
+**Tasarım İpucu:** [Journey CV — CV Letter](https://journey-cv.framer.website/cvletter) tasarımından ilham aldım. Tüy kalemle yazım konseptini çok beğendiğim için bağımsız ve ücretsiz bir Framer bileşeni olarak paylaşmaya karar verdim.
 
 ---
 
