@@ -1,2 +1,79 @@
-# QuillWriter
-Free Framer component for animated quill handwriting and customizable typography.
+# Quill Writer
+
+**Natural handwriting with a quill.**
+
+Free Framer Component · V1.0 · Built by [DeafBuild](https://deaf.build/)
+
+[English](#english) · [Türkçe](#türkçe)
+
+## English
+
+Quill Writer brings text to life through animated quill handwriting and ink dipping. Designed for portfolios, personal websites, biographies, letters, and editorial experiences.
+
+### Features
+
+- Character-based quill writing and ink dipping animation
+- Customizable typography, ink color, and images
+- Adjustable writing speed and start delay
+- Replay and Read Full Text controls
+- Responsive desktop, tablet, and mobile layouts
+- Connectable text field for Framer CMS
+- Real HTML text and reduced-motion support
+- Viewport-aware animation
+- No additional packages or runtime CDN required
+
+### Getting Started
+
+**One click. Copy. Paste. Create.**
+
+1. Copy the component from its Framer sharing link.
+2. Paste it directly into your Framer project.
+3. Customize your text and animation using Property Controls.
+
+No manual coding required.
+
+**Framer Component:** Sharing link coming soon.
+
+---
+
+## Türkçe
+
+Quill Writer, tüy kalemle el yazısı ve mürekkebe batırma animasyonuyla metinlere hayat veren ücretsiz bir Framer bileşenidir. Portfolyolar, kişisel web siteleri, biyografiler, mektuplar ve editoryal tasarımlar için kullanılabilir.
+
+### Özellikler
+
+- Karakter bazlı tüy kalemle yazım ve mürekkebe batırma animasyonu
+- Özelleştirilebilir tipografi, mürekkep rengi ve görseller
+- Ayarlanabilir yazım hızı ve başlangıç gecikmesi
+- Tekrar oynatma ve tam metni okuma
+- Masaüstü, tablet ve telefon uyumu
+- Framer CMS'e bağlanabilir metin alanı
+- Gerçek HTML metni ve azaltılmış hareket desteği
+- Görünür alana duyarlı animasyon
+- Ek paket veya runtime CDN gerektirmez
+
+### Kurulum
+
+**Tek tıkla kopyala, yapıştır ve tasarla.**
+
+1. Framer paylaşım bağlantısından bileşeni kopyalayın.
+2. Doğrudan Framer projenize yapıştırın.
+3. Property Controls üzerinden metninizi ve animasyonunuzu özelleştirin.
+
+Kod yazmanıza gerek yok.
+
+**Framer Bileşeni:** Paylaşım bağlantısı yakında eklenecek.
+
+---
+
+### Built With
+
+Framer · React · TypeScript
+
+This repository is an introduction to the component; source code is not distributed here.
+
+Bu repository, bileşeni tanıtmak için hazırlanmıştır; kaynak kod burada paylaşılmaz.
+
+**Every story deserves to be written.**
+
+Built by [DeafBuild](https://deaf.build/)
